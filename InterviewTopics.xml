@@ -1,0 +1,19 @@
+<suite  name = "Suite 1">
+    <!--
+	<test name ="Dropdrown test">
+		<classes>
+			<class name = "TestRunner.Dropdownlist"></class>
+		</classes>
+	</test>
+	 -->
+	 <test name="AjaxTest">
+		 <parameter name="url" value="https://rahulshettyacademy.com/AutomationPractice/"></parameter>
+		 <parameter name ="enterdata" value = "Be"></parameter>
+	     <parameter name = "givenitem" value = "Benin"></parameter>
+		     <classes>
+				<class name="TestRunner.Ajaxtest"></class>
+		     </classes>	 
+		 
+	 </test>
+	 
+</suite>
